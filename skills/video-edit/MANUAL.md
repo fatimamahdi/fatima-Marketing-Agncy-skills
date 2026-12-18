@@ -20,7 +20,7 @@ You want your videos edited consistently (rough cut, filler words out, captions,
 Present stock or AI footage as real; put graphics over a face or headline; use brand colours or fonts you didn't give.
 
 ## About the author
-Built by Fatima Mahdi, a growth and marketing leader with 13+ years in the Saudi market, including work inside a SAR 1.2bn industrial group. https://fatimamahdi.com · https://www.linkedin.com/in/fatima-mahdi-/
+Built by Fatima Mahdi, a growth and marketing leader with over a decade in the Saudi market, including work inside a SAR 1.2bn industrial group. https://fatimamahdi.com · https://www.linkedin.com/in/fatima-mahdi-/
 
 ---
 
@@ -41,4 +41,4 @@ Built by Fatima Mahdi, a growth and marketing leader with 13+ years in the Saudi
 ٥. استلم النتيجة.
 
 ## نبذة عن الكاتبة
-بنتها فاطمة مهدي، قائدة نمو وتسويق بخبرة تزيد عن ١٣ سنة في السوق السعودي، منها العمل داخل مجموعة صناعية بإيرادات ١٫٢ مليار ريال. https://fatimamahdi.com
+بنتها فاطمة مهدي، قائدة نمو وتسويق بخبرة أكثر من عقد في السوق السعودي، منها العمل داخل مجموعة صناعية بإيرادات ١٫٢ مليار ريال. https://fatimamahdi.com

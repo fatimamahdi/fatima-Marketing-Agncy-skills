@@ -20,7 +20,7 @@ You need to know where an obligation stands (company filings, tax returns, renew
 Send, label, share or delete anything; show full ID, account or card numbers; give legal or tax advice.
 
 ## About the author
-Built by Fatima Mahdi, a growth and marketing leader with 13+ years in the Saudi market, including work inside a SAR 1.2bn industrial group. https://fatimamahdi.com · https://www.linkedin.com/in/fatima-mahdi-/
+Built by Fatima Mahdi, a growth and marketing leader with over a decade in the Saudi market, including work inside a SAR 1.2bn industrial group. https://fatimamahdi.com · https://www.linkedin.com/in/fatima-mahdi-/
 
 ---
 
@@ -41,4 +41,4 @@ Built by Fatima Mahdi, a growth and marketing leader with 13+ years in the Saudi
 ٥. استلم النتيجة.
 
 ## نبذة عن الكاتبة
-بنتها فاطمة مهدي، قائدة نمو وتسويق بخبرة تزيد عن ١٣ سنة في السوق السعودي، منها العمل داخل مجموعة صناعية بإيرادات ١٫٢ مليار ريال. https://fatimamahdi.com
+بنتها فاطمة مهدي، قائدة نمو وتسويق بخبرة أكثر من عقد في السوق السعودي، منها العمل داخل مجموعة صناعية بإيرادات ١٫٢ مليار ريال. https://fatimamahdi.com

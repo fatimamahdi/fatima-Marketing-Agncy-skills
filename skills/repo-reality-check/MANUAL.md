@@ -21,7 +21,7 @@ You saw a GitHub project promoted online and want to know if it is real before y
 Run the project's code without your explicit request and a safe setup; treat stars or a demo as proof; invent requirements, numbers or results.
 
 ## About the author
-Built by Fatima Mahdi, a growth and marketing leader with 13+ years in the Saudi market, including work inside a SAR 1.2bn industrial group. https://fatimamahdi.com · https://www.linkedin.com/in/fatima-mahdi-/
+Built by Fatima Mahdi, a growth and marketing leader with over a decade in the Saudi market, including work inside a SAR 1.2bn industrial group. https://fatimamahdi.com · https://www.linkedin.com/in/fatima-mahdi-/
 
 ---
 
@@ -43,4 +43,4 @@ Built by Fatima Mahdi, a growth and marketing leader with 13+ years in the Saudi
 ٦. تستلم الحكم وجدول الادعاء مقابل الدليل مع الروابط والخطوة الجاية لكل فجوة.
 
 ## نبذة عن الكاتبة
-بنتها فاطمة مهدي، قائدة نمو وتسويق بخبرة تزيد عن ١٣ سنة في السوق السعودي، منها العمل داخل مجموعة صناعية بإيرادات ١٫٢ مليار ريال. https://fatimamahdi.com
+بنتها فاطمة مهدي، قائدة نمو وتسويق بخبرة أكثر من عقد في السوق السعودي، منها العمل داخل مجموعة صناعية بإيرادات ١٫٢ مليار ريال. https://fatimamahdi.com
